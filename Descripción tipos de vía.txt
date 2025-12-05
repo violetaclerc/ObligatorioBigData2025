@@ -1,0 +1,8 @@
+
+ Estructura de: Tipos de vía
+ 
+ Campo                      Null?    Tipo            Observaciones
+ -------------------------- -------- --------------- --------------------------------------------
+ TIPO_VIA                   NOT NULL NUMBER(2)	     Clave
+ DESCRIPCION                NOT NULL VARCHAR2(25)
+ DESC_ABREVIADA                      VARCHAR2(15)

@@ -1,0 +1,7 @@
+
+ Estructura de: Subcategorías de vias de transito
+ 
+ Campo                      Null?    Tipo            Observaciones
+ -------------------------- -------- --------------- --------------------------------------------------------------
+TIPO_SUBCATEGORIA 		     NUMBER(3)	      Tipos de subcategoría de los nombres de vias de tránsito
+DESCRIPCION			     VARCHAR2(100)    Descripción de los tipos de subcategoría de los nombres de vías de tránsito

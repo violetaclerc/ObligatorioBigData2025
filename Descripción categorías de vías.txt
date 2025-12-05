@@ -1,0 +1,7 @@
+
+ Estructura de: Categorías de vias de transito
+ 
+ Campo                      Null?    Tipo            Observaciones
+ -------------------------- -------- --------------- --------------------------------------------------------------
+TIPO_CATEGORIA 		   	     NUMBER(3)	     Tipos de categoría de los nombres de vias de tránsito
+DESCRIPCION			     VARCHAR2(100)    Descripción de los tipos de categoría de los nombres de vías de tránsito

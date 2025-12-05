@@ -1,0 +1,8 @@
+
+ Estructura de: Títulos
+ 
+ Campo                      Null?    Tipo            Observaciones
+ -------------------------- -------- --------------- --------------------------------------------
+ TITULO                     NOT NULL NUMBER(3)	     Clave
+ DESCRIPCION                NOT NULL VARCHAR2(50)
+ DESC_ABREVIADA             NOT NULL VARCHAR2(15)
